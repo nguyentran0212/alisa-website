@@ -2,7 +2,7 @@
 layout: default
 title: "认识 Alisa — 阿德莱德游戏治疗师"
 title_tag: "认识 Alisa | 阿德莱德游戏治疗师 | 游戏治疗硕士"
-description: "Alisa 是澳大利亚太平洋游戏治疗协会（APPTA）与游戏治疗师协会（PTPA）的注册游戏治疗师、幼教老师，在阿德莱德为3-8岁儿童及其家庭提供专业支持。"
+description: "Alisa 是澳大利亚太平洋游戏治疗协会（APPTA）的注册游戏治疗师、幼教老师，在阿德莱德为3-8岁儿童及其家庭提供专业支持。"
 lang: zh
 permalink: /zh/about/
 ---
@@ -32,18 +32,18 @@ permalink: /zh/about/
               <li><strong>注册游戏治疗师</strong>
                 <ul>
                   <li>APPTA（澳大拉西亚太平洋游戏治疗协会）</li>
-                  <li>PTPA（游戏治疗师从业者协会）</li>
+                  <li>PACFA（澳洲心理治疗与咨询联合会）</li>
                 </ul>
               </li>
             </ul>
           </div>
 
-          <div class="memberships" style="margin-top: var(--s-8);">
-            <a href="https://appta.org.au/member-directory/#!biz/id/690804f90c14a6a502038664" target="_blank" rel="noopener" aria-label="APPTA">
-              <img src="{{ site.baseurl }}/assets/images/appta-logo.png" alt="APPTA">
+          <div style="margin-top: var(--s-8); display: flex; align-items: center; gap: var(--s-6); flex-wrap: wrap;">
+            <a href="https://appta.org.au/member-directory/#!biz/id/690804f90c14a6a502038664/Credentials" target="_blank" rel="noopener" aria-label="APPTA 注册游戏治疗师徽章">
+              <img src="{{ site.baseurl }}/assets/images/appta-badge-rpt.png" alt="APPTA 注册游戏治疗师徽章" style="width: 140px; height: auto;">
             </a>
-            <a href="https://www.ptpa.org.au/adelaide/registered-play-therapist/chunxiao-liao?from=badge" target="_blank" rel="noopener" aria-label="PTPA">
-              <img src="{{ site.baseurl }}/assets/images/ptpa-logo.png" alt="PTPA">
+            <a href="https://pacfa.org.au/portal/TherapistProfile?Id=31031" target="_blank" rel="noopener" aria-label="PACFA 认证执业咨询师徽章">
+              <img src="{{ site.baseurl }}/assets/images/pacfa-badge.png" alt="PACFA 认证执业咨询师徽章" style="width: 140px; height: auto;">
             </a>
           </div>
 

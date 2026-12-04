@@ -2,7 +2,7 @@
 layout: default
 title: "Meet Alisa — Play Therapist in Adelaide"
 title_tag: "Meet Alisa | Play Therapist in Adelaide | Master of Play Therapy"
-description: "Alisa is a Registered Play Therapist (APPTA & PTPA) and early childhood teacher based in Adelaide, supporting children aged 3-8 and their families."
+description: "Alisa is a Registered Play Therapist (APPTA) and early childhood teacher based in Adelaide, supporting children aged 3-8 and their families."
 keywords: "Alisa play therapist Adelaide, Chunxiao Liao play therapy, registered play therapist APPTA, early childhood therapist Adelaide"
 lang: en
 permalink: /about/
@@ -33,18 +33,18 @@ permalink: /about/
               <li><strong>Registered Play Therapist</strong>
                 <ul>
                   <li>Australasia Pacific Play Therapy Association (APPTA)</li>
-                  <li>Play Therapy Practitioners Association (PTPA)</li>
+                  <li>Psychotherapy and Counselling Federation of Australia (PACFA)</li>
                 </ul>
               </li>
             </ul>
           </div>
 
-          <div class="memberships" style="margin-top: var(--s-8);">
-            <a href="https://appta.org.au/member-directory/#!biz/id/690804f90c14a6a502038664" target="_blank" rel="noopener" aria-label="APPTA — Australasia Pacific Play Therapy Association">
-              <img src="{{ site.baseurl }}/assets/images/appta-logo.png" alt="APPTA">
+          <div style="margin-top: var(--s-8); display: flex; align-items: center; gap: var(--s-6); flex-wrap: wrap;">
+            <a href="https://appta.org.au/member-directory/#!biz/id/690804f90c14a6a502038664/Credentials" target="_blank" rel="noopener" aria-label="APPTA — Registered Play Therapist badge">
+              <img src="{{ site.baseurl }}/assets/images/appta-badge-rpt.png" alt="APPTA Registered Play Therapist badge" style="width: 140px; height: auto;">
             </a>
-            <a href="https://www.ptpa.org.au/adelaide/registered-play-therapist/chunxiao-liao?from=badge" target="_blank" rel="noopener" aria-label="PTPA — Registered Play Therapist">
-              <img src="{{ site.baseurl }}/assets/images/ptpa-logo.png" alt="PTPA">
+            <a href="https://pacfa.org.au/portal/TherapistProfile?Id=31031" target="_blank" rel="noopener" aria-label="PACFA — Certified Practising Counsellor badge">
+              <img src="{{ site.baseurl }}/assets/images/pacfa-badge.png" alt="PACFA Certified Practising Counsellor badge" style="width: 140px; height: auto;">
             </a>
           </div>
 
@@ -66,7 +66,7 @@ permalink: /about/
   "name": {{ site.author.name | jsonify }},
   "alternateName": {{ site.author.alternate_name | jsonify }},
   "jobTitle": {{ site.author.role | jsonify }},
-  "description": "Registered Play Therapist (APPTA & PTPA) and early childhood teacher based in Adelaide, supporting children aged 3-8 and their families through play therapy.",
+  "description": "Registered Play Therapist (APPTA) and early childhood teacher based in Adelaide, supporting children aged 3-8 and their families through play therapy.",
   "url": {{ site.url | jsonify }},
   "email": {{ site.contact_email | jsonify }},
   "telephone": {{ site.contact_phone_e164 | jsonify }},
@@ -76,8 +76,7 @@ permalink: /about/
     { "@type": "EducationalOrganization", "name": "Master of Teaching (Early Childhood)" }
   ],
   "memberOf": [
-    { "@type": "Organization", "name": "Australasia Pacific Play Therapy Association (APPTA)", "url": "https://appta.org.au" },
-    { "@type": "Organization", "name": "Play Therapy Practitioners Association (PTPA)", "url": "https://www.ptpa.org.au" }
+    { "@type": "Organization", "name": "Australasia Pacific Play Therapy Association (APPTA)", "url": "https://appta.org.au" }
   ],
   "worksFor": { "@id": {{ site.url | append: "/#business" | jsonify }} },
   "areaServed": [
@@ -86,7 +85,6 @@ permalink: /about/
   ],
   "hasCredential": [
     { "@type": "EducationalOccupationalCredential", "credentialCategory": "registration", "name": "Registered Play Therapist — APPTA" },
-    { "@type": "EducationalOccupationalCredential", "credentialCategory": "registration", "name": "Registered Play Therapist — PTPA" },
     { "@type": "EducationalOccupationalCredential", "credentialCategory": "registration", "name": "Registered Teacher (Early Childhood), South Australia" }
   ]
 }
