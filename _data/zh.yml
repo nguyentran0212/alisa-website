@@ -12,13 +12,13 @@ buttons:
   send_message: "发送留言"
   read_full_bio: "阅读完整简介"
   register_interest: "注册您的兴趣"
-  book_discover_call: "预约15分钟免费咨询"
+  book_discover_call: "预约您的免费15分钟通话"
   view_all_articles: "查看所有文章"
   read_more: "阅读更多"
   find_out_more: "了解更多"
 
 form:
-  name_label: "您的姓名"
+  name_label: "家长/照顾者的姓名"
   name_placeholder: "例如 张小明"
   phone_label: "电话"
   phone_optional: "（选填）"
@@ -27,13 +27,8 @@ form:
   email_placeholder: "your.email@email.com"
   child_age_label: "孩子的年龄"
   child_age_placeholder: "例如 5 岁"
-  preferred_contact_label: "首选联系方式"
-  preferred_contact_options:
-    - "任何方式都可以"
-    - "邮件"
-    - "电话"
-  message_label: "留言"
-  message_placeholder: "是什么让您想到了游戏治疗？"
+  message_label: "我可以怎样支持您的家庭？"
+  message_placeholder: "欢迎简单分享一些关于您孩子的情况，或您想咨询的内容……"
   submit: "发送咨询"
   confidential: "您的咨询将被保密。"
   status_error: "抱歉，消息发送失败。请重试或直接发邮件给我。"
@@ -48,7 +43,7 @@ footer:
   inclusion: "Alisa 游戏治疗致力于为所有儿童和家庭提供包容且可及的服务，不分族裔、性别、性别认同与表达、残障情况、神经多样性、宗教或性取向。"
 
 splose_form_url: "https://play-therapy-with-alisa-1.splose.com/public-form/a81a2451-af8a-4692-9759-5d6fd76ade66"
-discovery_call_url: "mailto:hello@alisaplaytherapy.com?subject=15-minute%20Discover%20Call"
+discovery_call_url: "https://play-therapy-with-alisa-1.splose.com/online-booking/478f7207-dd16-490f-b49f-d38d5027a837"
 
 hero:
   eyebrow: "澳大利亚·阿德莱德"
@@ -56,10 +51,15 @@ hero:
   title: "用孩子最熟悉的语言 —"
   title_accent: "游戏"
   title_after_accent: "走进他们的世界"
-  subtitle: "为3-8岁的孩子与家庭提供游戏治疗支持。在游戏中，帮助孩子学会调节情绪、建立自信、掌握社交技巧，并与父母一起建立更安全、更温暖的亲子联结。"
-  cta_primary: "在线咨询"
+  subtitle: |-
+    为 3–8 岁正在经历情绪波动、生活变化、交友困难或自信心不足的孩子提供游戏治疗。
+    一个温暖、以孩子为中心的空间，帮助孩子表达情绪、建立自信，并按自己的节奏成长。
+  cta_primary: "预约免费15分钟通话"
   cta_secondary: "查看服务"
   cta_secondary_url: "#services"
+  service_lines:
+    - "上门服务覆盖北阿德莱德（North Adelaide）15 公里范围内"
+    - "在家庭、托儿所及学校"
 
 sections:
 
@@ -177,7 +177,7 @@ sections:
               </div>
             </div>
           </div>
-          <p class="fees-faq-note">上门服务（家中或学校）可能会收取出行费用。</p>
+          <p class="fees-faq-note">可能会收取出行费用，以支付交通开支，具体取决于距离北阿德莱德（North Adelaide）的距离。</p>
           <p class="fees-faq-disclaimer"><em>费用会在 2027 年 7 月做一次调整。如果有变化，您会提前收到通知。</em></p>
       - q: "来之前，孩子需要先被诊断或确诊吗？"
         a: "不需要。如果您对孩子的情绪、行为或社交发展有担忧，欢迎随时联系我。"
@@ -193,7 +193,10 @@ sections:
         a: "目前，游戏治疗在周三和周五开放，时间为上午8点30分至下午5点。如果上述时间都不合适，欢迎随时与我联系，我很乐意根据实际情况协商其他可行的时间。"
   contact:
     eyebrow: "联系我"
-    title: "在线咨询"
+    title: "不确定游戏治疗是否适合您的孩子？"
+    lead: |-
+      让我们从一次对话开始。
+      预约一次免费发现通话，或发送咨询，分享一些关于您孩子的情况，提出问题，并探索游戏治疗是否适合您的家庭。
     items:
       - label: "邮箱"
         value: "hello@alisaplaytherapy.com"

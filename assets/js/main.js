@@ -185,13 +185,6 @@
           return '';
         }
       },
-      preferredContact: {
-        el: document.getElementById('f-pref'),
-        err: document.getElementById('err-pref'),
-        test: function (v) {
-          return v ? '' : "Please choose how you'd like to be contacted.";
-        }
-      },
       message: {
         el: document.getElementById('f-msg'),
         err: document.getElementById('err-msg'),

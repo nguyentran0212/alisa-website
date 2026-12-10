@@ -12,13 +12,13 @@ buttons:
   send_message: "Send Enquiry"
   read_full_bio: "More about Alisa"
   register_interest: "Register Your Interest"
-  book_discover_call: "Book a Free 15-minute Discovery Call"
+  book_discover_call: "Book your free 15-minute call"
   view_all_articles: "View All Articles"
   read_more: "Read more"
   find_out_more: "Find out More"
 
 form:
-  name_label: "Your name"
+  name_label: "Parent/Caregiver's name"
   name_placeholder: "e.g. Sarah Chen"
   phone_label: "Phone"
   phone_optional: "(optional)"
@@ -27,13 +27,8 @@ form:
   email_placeholder: "your.email@email.com"
   child_age_label: "Child’s age"
   child_age_placeholder: "e.g. 5"
-  preferred_contact_label: "Preferred contact"
-  preferred_contact_options:
-    - "Either is fine"
-    - "Email"
-    - "Phone call"
-  message_label: "Your message"
-  message_placeholder: "Tell me a little about what brings you here."
+  message_label: "How can I support your family?"
+  message_placeholder: "Feel free to share a little about your child or what you'd like to enquire about..."
   submit: "Send enquiry"
   confidential: "Your enquiry is confidential."
   status_error: "Sorry, the message could not be sent. Please try again or email me directly."
@@ -49,7 +44,7 @@ footer:
 
 # Splose external form — Alisa uses this instead of an inline contact form.
 splose_form_url: "https://play-therapy-with-alisa-1.splose.com/public-form/04c0af96-beb3-4509-b853-e8d18937b193"
-discovery_call_url: "mailto:hello@alisaplaytherapy.com?subject=15-minute%20Discover%20Call"
+discovery_call_url: "https://play-therapy-with-alisa-1.splose.com/online-booking/478f7207-dd16-490f-b49f-d38d5027a837"
 
 hero:
   eyebrow: "Adelaide, Australia"
@@ -59,10 +54,15 @@ hero:
     in the language they know best —
   title_accent: "PLAY"          # colored via .accent span (clay color)
   title_after_accent: ""
-  subtitle: "Play therapy for children aged 3-8 and their families. Supporting emotional regulation, confidence, social skills, and connections."
-  cta_primary: "Make an Enquiry"
+  subtitle: |-
+    Play therapy for children aged 3–8 experiencing big feelings, changes, friendship challenges or difficulties with confidence.
+    A warm, child-centered space to express feelings, build confidence and grow at their own pace.
+  cta_primary: "Book a free 15-minute call"
   cta_secondary: "View services"
   cta_secondary_url: "#services"
+  service_lines:
+    - "Mobile sessions within 15 km of North Adelaide"
+    - "At home, childcare centres and schools"
 
 sections:
 
@@ -183,7 +183,7 @@ sections:
               </div>
             </div>
           </div>
-          <p class="fees-faq-note">For children seen in their home or school environment, travel charges may apply. We will always confirm and agree on travel costs before commencing mobile sessions.</p>
+          <p class="fees-faq-note">Travel fee may apply to cover travel expenses, depending on the distance from North Adelaide. We will always confirm and agree on travel costs before commencing mobile sessions.</p>
           <p class="fees-faq-disclaimer"><em>Fees are subject to review on 1 July, 2027.</em></p>
       - q: "Does my child need a diagnosis or referral?"
         a: "Not really. If you have concerns about your child's emotions, behaviour, or social development, feel free to reach out."
@@ -199,7 +199,10 @@ sections:
         a: "Sessions are available on Wednesdays and Fridays, between 8:30am and 5pm. If none of these days work, I'm happy to discuss another suitable time, subject to availability."
   contact:
     eyebrow: "Get in Touch"
-    title: "Make an enquiry"
+    title: "Not sure if play therapy is right for your child?"
+    lead: |-
+      Let's start with a conversation.
+      Book a free discovery call OR send an enquiry to share a little about your child, ask questions and explore whether play therapy might be a good fit for your family.
     items:
       - label: "Email"
         value: "hello@alisaplaytherapy.com"

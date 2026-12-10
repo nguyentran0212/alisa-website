@@ -25,10 +25,14 @@ permalink: /zh/
       <div class="hero-copy reveal">
         <p class="eyebrow">{{ site.data.zh.hero.eyebrow }}</p>
         <h1>{{ site.data.zh.hero.title | newline_to_br }}{% if site.data.zh.hero.title_accent and site.data.zh.hero.title_accent != "" %} <span class="accent">{{ site.data.zh.hero.title_accent }}</span>{% endif %}{% if site.data.zh.hero.title_after_accent and site.data.zh.hero.title_after_accent != "" %}<br>{{ site.data.zh.hero.title_after_accent }}{% endif %}</h1>
-        <p class="lede">{{ site.data.zh.hero.subtitle }}</p>
-        <p class="hero-meta-text">{{ site.data.zh.hero.meta }}</p>
+        <p class="lede">{{ site.data.zh.hero.subtitle | newline_to_br }}</p>
+        <div class="hero-service-lines">
+          {%- for line in site.data.zh.hero.service_lines -%}
+          <p class="hero-service-line">{% if forloop.index == 1 %}<svg class="svc-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-7-9-12a9 9 0 0 1 18 0c-2 5-9 12-9 12z"/><circle cx="12" cy="9" r="2.5"/></svg>{% else %}<svg class="svc-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg>{% endif %}{{ line }}</p>
+          {%- endfor -%}
+          </div>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="{{ site.baseurl }}/zh/#contact">{{ site.data.zh.hero.cta_primary }}</a>
+          <a class="btn btn-primary" href="https://play-therapy-with-alisa-1.splose.com/online-booking/478f7207-dd16-490f-b49f-d38d5027a837" target="_blank" rel="noopener">{{ site.data.zh.hero.cta_primary }}</a>
           <a class="btn btn-ghost" href="{{ site.baseurl }}/zh/{{ site.data.zh.hero.cta_secondary_url }}">{{ site.data.zh.hero.cta_secondary }}</a>
         </div>
       </div>
@@ -182,6 +186,10 @@ permalink: /zh/
           <div class="section-head">
             <p class="eyebrow">{{ site.data.zh.sections.contact.eyebrow }}</p>
             <h2>{{ site.data.zh.sections.contact.title }}</h2>
+            <p class="section-lead">{{ site.data.zh.sections.contact.lead | newline_to_br | replace: '预约一次免费发现通话，或发送咨询', '<span class="lead-accent">预约一次免费发现通话，或发送咨询</span>' }}</p>
+            <div class="contact-cta">
+              <a class="btn btn-primary" href="{{ site.data.zh.discovery_call_url }}" target="_blank" rel="noopener">{{ site.data.zh.buttons.book_discover_call }}</a>
+            </div>
           </div>
 
           <ul class="contact-list reveal" style="--d: 0.08s">
@@ -239,26 +247,11 @@ permalink: /zh/
             <p class="field-error" id="err-email" hidden></p>
           </div>
 
-          <div class="form-row">
-            <div class="field">
-              <label for="f-age">{{ site.data.zh.form.child_age_label }}</label>
-              <input type="text" id="f-age" name="childAge" inputmode="numeric"
-                     placeholder="{{ site.data.zh.form.child_age_placeholder }}" required aria-describedby="err-age">
-              <p class="field-error" id="err-age" hidden></p>
-            </div>
-            <div class="field">
-              <label for="f-pref">{{ site.data.zh.form.preferred_contact_label }}</label>
-              <select id="f-pref" name="preferredContact" aria-describedby="err-pref">
-                {%- for opt in site.data.zh.form.preferred_contact_options -%}
-                  {%- if forloop.first -%}
-                    <option selected>{{ opt }}</option>
-                  {%- else -%}
-                    <option>{{ opt }}</option>
-                  {%- endif -%}
-                {%- endfor -%}
-              </select>
-              <p class="field-error" id="err-pref" hidden></p>
-            </div>
+          <div class="field">
+            <label for="f-age">{{ site.data.zh.form.child_age_label }}</label>
+            <input type="text" id="f-age" name="childAge" inputmode="numeric"
+                   placeholder="{{ site.data.zh.form.child_age_placeholder }}" required aria-describedby="err-age">
+            <p class="field-error" id="err-age" hidden></p>
           </div>
 
           <div class="field">
@@ -288,24 +281,4 @@ permalink: /zh/
       </div>
     </div>
   </section>
-
-  <!-- ============ CTA BAND (warm, between contact and footer) ============
-       Mirrors the freetobeplay reference: heading on the left, vertical
-       hairline divider, big primary button on the right linking to the
-       Splose external form. Sits on --band-tint so it reads as a
-       distinct strip after the contact section's --band. -->
-  <section class="cta-band">
-    <div class="wrap">
-      <div class="cta-grid">
-        <div class="cta-text">
-          <h2>{{ site.data.zh.sections.cta.heading }}</h2>
-        </div>
-        <div class="cta-divider" aria-hidden="true"></div>
-        <div class="cta-action">
-          <a class="btn btn-primary" href="{{ site.data.zh.splose_form_url }}" target="_blank" rel="noopener">{{ site.data.zh.sections.cta.cta }}</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
 </main>

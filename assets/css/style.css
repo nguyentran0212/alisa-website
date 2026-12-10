@@ -238,6 +238,8 @@ section { position: relative; }
 .section-head.center { margin-inline: auto; text-align: center; }
 .section-head p { margin-top: 1rem; max-width: 55ch; }
 .section-head.center p { margin-inline: auto; }
+.contact-cta { margin-top: var(--s-6); }
+.lead-accent { font-weight: 700; color: var(--sage-darker); }
 
 /* ============ buttons ============ */
 
@@ -490,13 +492,36 @@ section { position: relative; }
 }
 .hero h1 { margin-bottom: var(--s-2); text-wrap: balance; max-width: 18ch; }
 .hero h1 .accent { color: var(--clay); }
-.hero-copy { min-width: 0; max-width: 36rem; }
 .hero .lede { max-width: 32rem; margin-top: var(--s-4); }
 .hero-meta-text {
   margin-top: var(--s-3);
   font-size: var(--fs-sm);
   font-weight: 600;
   letter-spacing: 0.04em;
+  color: var(--sage-deep);
+}
+.hero-service-lines {
+  margin-top: var(--s-6);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: var(--sage-deep);
+}
+.hero-service-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+}
+/* Per-line icons: pin (location) and house, both in deep sage. */
+.hero-service-line .svc-ico {
+  flex: 0 0 auto;
+  width: 1.1em;
+  height: 1.1em;
+  margin-top: 0.28em;
   color: var(--sage-deep);
 }
 .hero-actions {
@@ -506,7 +531,6 @@ section { position: relative; }
   align-items: center;
   gap: var(--s-4);
 }
-
 /* Full-bleed background image. z-index 0 so the gradient and copy sit
    above it. */
 .hero-art {
@@ -1160,7 +1184,7 @@ section { position: relative; }
   align-items: start;
 }
 .contact-info { min-width: 0; }
-.contact-info .section-head { margin-bottom: var(--s-6); }
+.contact-info .section-head { margin-bottom: var(--s-10); }
 
 /* Form sits in the right column of .contact-grid. Drop the .form-card
    default max-width (60rem) so it fills the grid column instead of

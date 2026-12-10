@@ -5,3 +5,8 @@ _site/
 *.log
 .cptr
 vendor/
+.bundle/
+
+# Stray working copies of badge images (real copies live in assets/images/)
+/PACFA badge.png
+/appta-badge-rpt.png
